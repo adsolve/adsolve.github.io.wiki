@@ -1,1 +1,0 @@
-This Wiki contains notes on how to update most of the site content.
