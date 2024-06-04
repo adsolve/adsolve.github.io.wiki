@@ -45,7 +45,6 @@ Note that only existing work streams (1-5) are supported. Adding/removing work s
 The website will handle sorting entries in chronological order, so no need to explicitly sort the entries.
 
 ### publications and software
-> As of now (10 May 2024) this feature is not yet on main, but there will be support in the future (see the respective branch).
 * To add/modify entries, go to `other_data/outputs.bib` and edit the bibtex. 
 * IMPORTANT:
   - If there is an online PDF associated with the output, include the URL in the field "url".
